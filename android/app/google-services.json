@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "659167307741",
+    "project_id": "partidahora",
+    "storage_bucket": "partidahora.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659167307741:android:dd95c97cc31b81ce02f834",
+        "android_client_info": {
+          "package_name": "com.example.partidahora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgbbV6a8mrB34nY5dcjgbLFUPz1GFoD9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
